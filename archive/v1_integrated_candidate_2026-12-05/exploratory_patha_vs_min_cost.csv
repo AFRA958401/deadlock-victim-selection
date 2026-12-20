@@ -1,0 +1,2 @@
+policy_A,policy_B,metric,matched_pairs,mean_improvement_A_vs_B,ci95_low,ci95_high,paired_signflip_p,direction
+path-a,minimum-cost,wasted_work,6,-4.833333333333333,-10.333333333333334,0.0,0.24648767561621918,lower_is_better

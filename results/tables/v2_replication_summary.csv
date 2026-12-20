@@ -1,0 +1,8 @@
+v1 finding,v1 sign,E1 mean difference,E1 Holm p,E1 replicated,E2 mean difference,E2 Holm p,E2 replicated
+Work lost: Adaptive vs Minimum History,-,-3.985185,0.001794,Yes,-2.665432,0.012744,Yes
+Terminated processes: Adaptive vs Minimum Cost,-,-0.572840,0.015719,Yes,-0.580247,0.007851,Yes
+Terminated processes: Adaptive vs Lowest Priority,-,-2.511111,0.001828,Yes,-2.532099,0.005491,Yes
+Recovery time: Adaptive vs Minimum Cost,-,-2.724691,0.002238,Yes,-2.812346,0.004193,Yes
+Max victimisations: Adaptive vs Minimum Cost,-,-0.462963,0.001828,Yes,-0.459259,0.004484,Yes
+Max victimisations: Adaptive vs Lowest Priority,-,-0.654321,0.001828,Yes,-0.624691,0.004061,Yes
+Max victimisations: Adaptive vs Minimum History,+,0.296296,0.006558,Yes,0.300000,0.002783,Yes

@@ -1,0 +1,102 @@
+{
+  "selected_weights": [
+    0.0,
+    0.8,
+    0.0,
+    0.2
+  ],
+  "train_selection_rule": "minimum mean wasted_work; throughput tie-break",
+  "train_summary": {
+    "weights": [
+      0.0,
+      0.8,
+      0.0,
+      0.2
+    ],
+    "mean_wasted_work": 139.44444444444446,
+    "mean_throughput": 0.09425925925925926,
+    "runs": 18
+  },
+  "train_workloads": [
+    [
+      3,
+      0.25,
+      2
+    ],
+    [
+      3,
+      0.5,
+      2
+    ],
+    [
+      5,
+      0.25,
+      3
+    ],
+    [
+      5,
+      0.5,
+      3
+    ],
+    [
+      3,
+      0.5,
+      3
+    ],
+    [
+      5,
+      0.25,
+      2
+    ]
+  ],
+  "validation_workloads": [
+    [
+      3,
+      0.8,
+      2
+    ],
+    [
+      5,
+      0.8,
+      3
+    ],
+    [
+      5,
+      0.5,
+      4
+    ]
+  ],
+  "test_workloads": [
+    [
+      5,
+      1.0,
+      4
+    ],
+    [
+      3,
+      1.0,
+      3
+    ],
+    [
+      8,
+      0.8,
+      4
+    ],
+    [
+      5,
+      0.25,
+      4
+    ]
+  ],
+  "seed_sets": [
+    11,
+    22,
+    33,
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "status": "exploratory; not confirmatory/preregistered"
+}

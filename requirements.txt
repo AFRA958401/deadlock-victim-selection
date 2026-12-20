@@ -1,0 +1,10 @@
+# Exact versions used to produce every v2.1.0 output (Python 3.13.18, Linux x86_64).
+# The legacy datasets were originally produced with Python 3.13.5 / NumPy 2.3.5 and regenerate
+# byte-for-byte with the versions below.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+adjustText==1.4.0
+# Real-DBMS harness only (realdb/); not needed for the simulation reproduction
+psycopg[binary]==3.3.10

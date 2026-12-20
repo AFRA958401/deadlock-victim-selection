@@ -1,0 +1,1 @@
+import simulation_emergency as s; runs=[s.run("Path A Emergency",100,3,0.8,seed) for seed in (1,4)]; [print("seed",r["seed"],"terminated",r["terminated"],"max_victims",r["max_victimisations"]) for r in runs]; assert all(r["max_victimisations"]<=5 for r in runs); print("TERMINATION CAP CHECK: PASSED")

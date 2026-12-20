@@ -1,0 +1,73 @@
+# Analysis plan for the v2.0.0 experiments
+
+Status: written and frozen before any v2.0.0 experiment was run. Its SHA-256 and the freeze time are
+recorded in `data/plan_freeze.json`, and `reproduce_all.py` refuses to run the v2 experiments if the
+file has changed. This is an internal freeze for this revision, not a public preregistration.
+
+## Fixed elements
+
+* Simulator: `src/sim_general.py`, which reproduces the legacy simulator byte-for-byte at its default
+  settings (checked by `tools/check_legacy_regeneration.py`).
+* Unit of analysis: a workload configuration (cluster). Policies are paired on identical workloads
+  (same configuration and seed). Seed-level differences are averaged within each configuration.
+* Test: two-sided Wilcoxon signed-rank on configuration-level mean differences; effect size:
+  matched-pairs rank-biserial correlation; 95% CI: two-stage cluster bootstrap (configurations, then
+  seeds within configuration), B = 1,500, seed 20261123; multiplicity: Holm within each family below.
+  Differences are always Adaptive (or the named proposed policy) minus comparator.
+* Metrics: recovery cost (primary), work lost, terminated processes, recovery time, throughput,
+  repeat proxy, max victimisations, Jain progress fairness (as in the paper).
+* Seeds never overlap between purposes: tuning 200-209, confirmatory replication 100-129,
+  extended workloads 300-309, sensitivity 400-409. Legacy seeds 0-29 are reused only for the
+  restart-semantics check (E2) and the fairness description (E6) of the published runs.
+
+## Experiments, hypotheses and families
+
+**E5 Weight tuning (runs first; training data only).** Fixed-weight scores on the 4-weight simplex
+with step 0.1 (286 vectors), legacy model and design (27 configurations), seeds 200-204. Selection
+criterion: lowest mean recovery cost; ties broken by lowest mean terminated processes, then
+lexicographic order. Seeds 205-209 are used only to report the rank stability of the selected vector.
+The selected vector becomes the policy `Tuned Weight`. No later data are used for tuning.
+
+**E1 Confirmatory replication (legacy model and design, fresh seeds 100-129).**
+* Family F1 (primary, Holm over 32): Adaptive vs Minimum Cost, Lowest Priority, Minimum History and
+  Fixed Weight on the 8 metrics. A v1 finding (the 7 Holm-significant comparisons of Table 3)
+  replicates if the difference has the same sign and Holm p < 0.05 in F1.
+* Equivalence (H2): Adaptive vs Fixed Weight recovery cost is equivalent within +/-3.0 cost units
+  (about 2% of the v1 Fixed Weight mean of 145.7), tested by two one-sided Wilcoxon tests at alpha 0.05
+  on configuration-level mean differences.
+* Family F2 (secondary, Holm over 40): Adaptive vs Youngest First, Random, Wait-Die, Wound-Wait and
+  Tuned Weight on the 8 metrics.
+
+**E2 Restart-semantics robustness (legacy design, seeds 0-29).** Same policies as E1 with strict
+back-of-queue restart. Family F3 (Holm over 32) mirrors F1. Also reported: how often the legacy
+restart rule lets a victim re-acquire the type a cycle partner is waiting for (legacy restart, same
+runs), and whether each F1 finding keeps its sign and significance.
+
+**E3 Extended workloads (seeds 300-309).** Factorial over instances {1, 2, 4} x arrivals {window,
+Poisson, bursty} x hotspot skew {0, 1.0} x detection trigger {stall, periodic every 10 ticks}
+(36 model variants) x n {50, 100} x R {3, 5} x C {0.5, 0.8} = 288 workload clusters, strict
+back-of-queue restart. Policies: Adaptive, Fixed Weight, Minimum Cost, Lowest Priority, Minimum
+History, Youngest First, Random, Wait-Die, Wound-Wait, Tuned Weight.
+* Family F4 (Holm over 45): Adaptive vs the 9 other policies on recovery cost, work lost, terminated
+  processes, throughput and Jain progress fairness.
+* Heterogeneity (descriptive): Adaptive minus Minimum Cost, Fixed Weight and Wound-Wait recovery
+  cost within each level of each factor, with bootstrap CIs; share of clusters in which Adaptive
+  has the lowest recovery cost among the detection-and-recovery policies.
+* E3b scale slice (descriptive): n = 200, R {5, 8}, C {0.5, 0.8}, instances {2, 4}, arrivals
+  {window, Poisson}, same policies and seeds.
+
+**E4 Sensitivity (legacy model and design, seeds 400-409; descriptive).** One factor at a time:
+restart penalty {0, 1, 2, 5, 10}, termination penalty {2, 5, 10, 20}, victim cap {3, 5, 8}.
+Reported: Adaptive minus Minimum Cost and Adaptive minus Fixed Weight recovery cost and
+terminated processes with bootstrap CIs at each setting. No significance claims.
+
+**E6 Fairness of the published runs (legacy model and design, seeds 0-29; descriptive).** Per-process
+victimisation distribution (processes victimised at least twice / three times, Gini coefficient of
+victim counts), longest waits, processes still waiting at the horizon after at least 100 ticks without
+ever being a victim, and terminations of high-priority (priority >= 4) processes, per policy.
+
+## Reporting rules
+
+* Every figure and table is generated by scripts in this repository from the run-level CSV files.
+* Results that fail to replicate, or that reverse in the extended workloads, are reported as such.
+* No claim of starvation freedom, production performance, or Q1-level novelty is made from these data.

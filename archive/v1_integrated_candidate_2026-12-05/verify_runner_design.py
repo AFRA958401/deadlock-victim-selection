@@ -1,0 +1,1 @@
+import experiment_runner as e; e.check_against_manuscript(); print('Main tasks:',len(e.build_tasks('main'))); print('Supplementary tasks:',len(e.build_tasks('supplementary'))); print('Test tasks:',len(e.build_tasks('test'))); print('DESIGN VALIDATION PASSED')

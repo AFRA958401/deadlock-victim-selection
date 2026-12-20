@@ -1,0 +1,19 @@
+{
+  "experiment": "e1",
+  "rows": 8100,
+  "csv_sha256": "50a9bb43917127fa20373ace2caf0ef079c21420f4d9473ae660a03459b9ce27",
+  "sim_general_sha256": "bad6bad1e8725a5bea7131f0382577eaf7a2df5d8934cf82321631e8686e8c60",
+  "run_v2_sha256": "e5180bc71288f236b27e68c07b156e1cb535508a29f94217cc5499a39ee2e6e2",
+  "plan_sha256": "9979666bf6b02cfac4e7c187c873e25b7bd6886311a6494586195cf1474f0b4f",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "command": "experiments/run_v2.py e1 --workers 2",
+  "created_utc": "2026-12-13T09:10:47+00:00",
+  "model": "legacy",
+  "seeds": [
+    100,
+    129
+  ]
+}

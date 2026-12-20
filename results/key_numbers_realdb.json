@@ -1,0 +1,249 @@
+{
+  "runs": 264,
+  "runs_with_client_errors": 7,
+  "runs_analysed": 257,
+  "configs": 12,
+  "excluded_runs": [
+    {
+      "policy": "Wait-Die",
+      "clients": 16,
+      "hot": 192,
+      "k": 8,
+      "seed": 1,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wait-Die",
+      "clients": 32,
+      "hot": 48,
+      "k": 8,
+      "seed": 1,
+      "errors": 2,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wait-Die",
+      "clients": 32,
+      "hot": 192,
+      "k": 4,
+      "seed": 1,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wound-Wait",
+      "clients": 32,
+      "hot": 48,
+      "k": 4,
+      "seed": 2,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wait-Die",
+      "clients": 32,
+      "hot": 48,
+      "k": 4,
+      "seed": 2,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wait-Die",
+      "clients": 32,
+      "hot": 192,
+      "k": 4,
+      "seed": 2,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    },
+    {
+      "policy": "Wait-Die",
+      "clients": 32,
+      "hot": 192,
+      "k": 8,
+      "seed": 2,
+      "errors": 1,
+      "first_error": "QueryCanceled('canceling statement due to user request')"
+    }
+  ],
+  "runs_without_commits": 0,
+  "familyR_significant": 10,
+  "familyR_significant_including_error_runs": 10,
+  "familyR_decisions_changed_including_error_runs": 0,
+  "equivalence_throughput_adaptive_fixed": {
+    "margin_pct": 5.0,
+    "mean_rel_diff_pct": -1.4061202682531446,
+    "min_pct": -10.936431989063587,
+    "max_pct": 7.104028594832079,
+    "tost_p": 0.01708984375
+  },
+  "adaptive_decisions": 15093,
+  "adaptive_agree_fixed_share": 0.866626913138541,
+  "adaptive_agree_mincost_share": 0.5678128933942888,
+  "mean_candidates": 4.368647717484927,
+  "blocked_fraction_by_config": {
+    "c8_h48_k4": 0.5458505770558805,
+    "c8_h48_k8": 0.8343412504248834,
+    "c8_h192_k4": 0.14562059806970074,
+    "c8_h192_k8": 0.44890327415483827,
+    "c16_h48_k4": 0.8517879477965975,
+    "c16_h48_k8": 0.9520207102096478,
+    "c16_h192_k4": 0.3254960530290999,
+    "c16_h192_k8": 0.7702872383352097,
+    "c32_h48_k4": 0.971694588756584,
+    "c32_h48_k8": 0.9898940795797035,
+    "c32_h192_k4": 0.7234725535247465,
+    "c32_h192_k8": 0.9307759525725828
+  },
+  "native_deadlocks_total": 15217,
+  "recancels_total": 563,
+  "means": {
+    "Adaptive": {
+      "throughput": 227.059,
+      "lat_p95_ms": 673.7576,
+      "lat_p50_ms": 295.2318,
+      "aborts_per_1000_commits": 1537.5187,
+      "terminated": 15.3333,
+      "work_lost_ms": 3495.7166,
+      "measured_blocked_fraction": 0.7167,
+      "max_victimisations": 3.625,
+      "throughput_vs_native_geomean": 1.3446,
+      "p95_vs_native_geomean": 0.9776
+    },
+    "Fixed Weight": {
+      "throughput": 225.2153,
+      "lat_p95_ms": 669.7989,
+      "lat_p50_ms": 286.6167,
+      "aborts_per_1000_commits": 1496.9185,
+      "terminated": 15.9583,
+      "work_lost_ms": 3302.6883,
+      "measured_blocked_fraction": 0.7165,
+      "max_victimisations": 3.7083,
+      "throughput_vs_native_geomean": 1.3645,
+      "p95_vs_native_geomean": 0.9803
+    },
+    "Minimum Cost": {
+      "throughput": 234.684,
+      "lat_p95_ms": 647.3902,
+      "lat_p50_ms": 230.0968,
+      "aborts_per_1000_commits": 1306.9651,
+      "terminated": 20.7917,
+      "work_lost_ms": 2774.5129,
+      "measured_blocked_fraction": 0.7141,
+      "max_victimisations": 3.9167,
+      "throughput_vs_native_geomean": 1.4587,
+      "p95_vs_native_geomean": 0.9446
+    },
+    "Lowest Priority": {
+      "throughput": 221.9236,
+      "lat_p95_ms": 606.6475,
+      "lat_p50_ms": 189.9619,
+      "aborts_per_1000_commits": 1744.9944,
+      "terminated": 54.2083,
+      "work_lost_ms": 4371.6911,
+      "measured_blocked_fraction": 0.7192,
+      "max_victimisations": 4.2917,
+      "throughput_vs_native_geomean": 1.2771,
+      "p95_vs_native_geomean": 0.9422
+    },
+    "Minimum History": {
+      "throughput": 218.8438,
+      "lat_p95_ms": 764.399,
+      "lat_p50_ms": 335.2087,
+      "aborts_per_1000_commits": 2010.8233,
+      "terminated": 20.5,
+      "work_lost_ms": 4564.0482,
+      "measured_blocked_fraction": 0.7245,
+      "max_victimisations": 3.9583,
+      "throughput_vs_native_geomean": 1.1931,
+      "p95_vs_native_geomean": 1.068
+    },
+    "Youngest First": {
+      "throughput": 225.9375,
+      "lat_p95_ms": 712.446,
+      "lat_p50_ms": 355.7609,
+      "aborts_per_1000_commits": 1695.9278,
+      "terminated": 22.0,
+      "work_lost_ms": 4162.9818,
+      "measured_blocked_fraction": 0.7158,
+      "max_victimisations": 3.625,
+      "throughput_vs_native_geomean": 1.3041,
+      "p95_vs_native_geomean": 0.9652
+    },
+    "Random": {
+      "throughput": 223.1424,
+      "lat_p95_ms": 613.5236,
+      "lat_p50_ms": 218.1678,
+      "aborts_per_1000_commits": 2542.8978,
+      "terminated": 44.0833,
+      "work_lost_ms": 4769.8629,
+      "measured_blocked_fraction": 0.7213,
+      "max_victimisations": 4.0833,
+      "throughput_vs_native_geomean": 1.1868,
+      "p95_vs_native_geomean": 0.9634
+    },
+    "Tuned Weight": {
+      "throughput": 208.6667,
+      "lat_p95_ms": 817.0894,
+      "lat_p50_ms": 208.3269,
+      "aborts_per_1000_commits": 9666.3846,
+      "terminated": 62.4167,
+      "work_lost_ms": 6887.157,
+      "measured_blocked_fraction": 0.7326,
+      "max_victimisations": 4.375,
+      "throughput_vs_native_geomean": 0.7969,
+      "p95_vs_native_geomean": 1.1592
+    },
+    "Wait-Die": {
+      "throughput": 228.2176,
+      "lat_p95_ms": 518.0827,
+      "lat_p50_ms": 313.9542,
+      "aborts_per_1000_commits": 10454.4838,
+      "terminated": 0.0,
+      "work_lost_ms": 21244.5933,
+      "measured_blocked_fraction": 0.6092,
+      "max_victimisations": 28.5,
+      "throughput_vs_native_geomean": 1.4926,
+      "p95_vs_native_geomean": 0.8373
+    },
+    "Wound-Wait": {
+      "throughput": 261.1812,
+      "lat_p95_ms": 370.8732,
+      "lat_p50_ms": 254.367,
+      "aborts_per_1000_commits": 3890.118,
+      "terminated": 0.0,
+      "work_lost_ms": 19788.2443,
+      "measured_blocked_fraction": 0.6304,
+      "max_victimisations": 12.1304,
+      "throughput_vs_native_geomean": 1.7776,
+      "p95_vs_native_geomean": 0.6621
+    },
+    "PostgreSQL native": {
+      "throughput": 220.5243,
+      "lat_p95_ms": 634.7569,
+      "lat_p50_ms": 217.2685,
+      "aborts_per_1000_commits": 6615.1128,
+      "terminated": 49.4167,
+      "work_lost_ms": 5340.72,
+      "measured_blocked_fraction": 0.0,
+      "max_victimisations": 4.0833,
+      "throughput_vs_native_geomean": 1.0,
+      "p95_vs_native_geomean": 1.0
+    }
+  },
+  "throughput_rank": [
+    "Wound-Wait",
+    "Minimum Cost",
+    "Wait-Die",
+    "Adaptive",
+    "Youngest First",
+    "Fixed Weight",
+    "Random",
+    "Lowest Priority",
+    "PostgreSQL native",
+    "Minimum History",
+    "Tuned Weight"
+  ]
+}

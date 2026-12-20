@@ -1,0 +1,16 @@
+# Re-run the real-DBMS experiment R1 on your own machine.
+#   docker compose -f realdb/docker-compose.yml up -d db
+#   REALDB_DSN="host=localhost port=5544 user=postgres password=postgres dbname=postgres" \
+#     python realdb/run_matrix.py --out data/realdb/r1_results_mymachine.csv
+#   python analysis/realdb_analysis.py --data data/realdb/r1_results_mymachine.csv --out results_mymachine
+# Settings match the validation machine (see data/realdb/r1_results.meta.json).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5544:5432"
+    command: >
+      postgres -c max_connections=120 -c shared_buffers=256MB -c fsync=off
+               -c synchronous_commit=off -c full_page_writes=off -c deadlock_timeout=1s

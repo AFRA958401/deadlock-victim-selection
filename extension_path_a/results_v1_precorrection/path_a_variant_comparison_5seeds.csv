@@ -1,0 +1,6 @@
+seed,strict_completed,strict_restarts,strict_unresolved,emergency_completed,emergency_restarts,emergency_unresolved,emergency_terminated
+0,17,121,0,17,121,0,0
+1,16,101,106,17,127,0,1
+2,15,122,13,15,126,0,0
+3,16,121,0,16,121,0,0
+4,16,97,91,16,122,0,1

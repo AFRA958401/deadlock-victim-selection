@@ -1,0 +1,30 @@
+{
+  "selected": [
+    0.0,
+    0.0,
+    0.1,
+    0.9
+  ],
+  "selected_policy": "W[0.0,0.0,0.1,0.9]",
+  "train_mean_recovery_cost": 135.65185185185186,
+  "train_mean_terminated": 2.6222222222222222,
+  "validation_mean_recovery_cost": 142.5185185185185,
+  "validation_rank_among_top20": 1,
+  "adaptive_validation_mean_recovery_cost": 146.34814814814814,
+  "grid_size": 286,
+  "train_seeds": [
+    200,
+    204
+  ],
+  "validation_seeds": [
+    205,
+    209
+  ],
+  "weight_order": [
+    "cost",
+    "history",
+    "priority",
+    "resource"
+  ],
+  "runtime_s": 143.6
+}

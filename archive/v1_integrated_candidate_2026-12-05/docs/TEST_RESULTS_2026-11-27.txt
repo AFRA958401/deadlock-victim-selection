@@ -1,0 +1,29 @@
+test_configured_cycle_pattern (test_extended_simulator.ExpandedTests.test_configured_cycle_pattern) ... ok
+test_cycle_detection (test_extended_simulator.ExpandedTests.test_cycle_detection) ... ok
+test_cycle_length_validation (test_extended_simulator.ExpandedTests.test_cycle_length_validation) ... ok
+test_deterministic (test_extended_simulator.ExpandedTests.test_deterministic) ... ok
+test_graph_includes_running_holders (test_extended_simulator.ExpandedTests.test_graph_includes_running_holders) ... ok
+test_lifetime_bound_with_rollover_disabled (test_extended_simulator.ExpandedTests.test_lifetime_bound_with_rollover_disabled) ... ok
+test_no_hidden_termination_threshold (test_extended_simulator.ExpandedTests.test_no_hidden_termination_threshold) ... ok
+test_path_a_cap_and_emergency_override_are_real (test_extended_simulator.ExpandedTests.test_path_a_cap_and_emergency_override_are_real) ... ok
+test_path_a_emergency_fallback_can_be_disabled (test_extended_simulator.ExpandedTests.test_path_a_emergency_fallback_can_be_disabled) ... ok
+test_smoke_all_policy_outputs (test_extended_simulator.ExpandedTests.test_smoke_all_policy_outputs) ... ok
+test_timeout_handles_zero_wait_start (test_extended_simulator.ExpandedTests.test_timeout_handles_zero_wait_start) ... ok
+test_path_a_emergency_selects_when_all_regular_candidates_capped (test_extended_simulator.PathAEpochTests.test_path_a_emergency_selects_when_all_regular_candidates_capped) ... ok
+test_ring_request_graph_is_cycle (test_extended_simulator.PathAEpochTests.test_ring_request_graph_is_cycle) ... ok
+test_small_oracle_selects_cycle_breaker (test_extended_simulator.PathAEpochTests.test_small_oracle_selects_cycle_breaker) ... ok
+test_ci_deterministic_and_contains_mean (test_paired_analysis.AnalysisTests.test_ci_deterministic_and_contains_mean) ... ok
+test_holm_monotonic (test_paired_analysis.AnalysisTests.test_holm_monotonic) ... ok
+test_signflip_extreme (test_paired_analysis.AnalysisTests.test_signflip_extreme) ... ok
+test_all_capped_returns_no_victim_without_reset (test_path_a_extension.Tests.test_all_capped_returns_no_victim_without_reset) ... ok
+test_cap_protects (test_path_a_extension.Tests.test_cap_protects) ... ok
+test_emergency_override_separately_marked (test_path_a_extension.Tests.test_emergency_override_separately_marked) ... ok
+test_estimator (test_path_a_extension.Tests.test_estimator) ... ok
+test_history (test_path_a_extension.Tests.test_history) ... ok
+test_proof_text_mentions_lifetime_cap_and_limit (test_path_a_extension.Tests.test_proof_text_mentions_lifetime_cap_and_limit) ... ok
+test_selection_count_cannot_exceed_lifetime_cap (test_path_a_extension.Tests.test_selection_count_cannot_exceed_lifetime_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.098s
+
+OK

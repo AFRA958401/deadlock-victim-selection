@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "A Validation-Anchored Methodology for Evaluating Deadlock Victim-Selection Policies: code and data"
+type: software
+license: MIT
+authors:
+  - family-names: "Fatima"
+    given-names: "Afra"
+    affiliation: "University of Management and Technology"
+  - family-names: "Rehan"
+    given-names: "Rafia"
+    affiliation: "University of Management and Technology"
+  - family-names: "Ali"
+    given-names: "Tuba Akbar"
+    affiliation: "University of Management and Technology"
+contact:
+  - family-names: "Ghouri"
+    given-names: "Mohsin Ghaffar"
+    affiliation: "University of Management and Technology"
+version: "2.1.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/AFRA958401/deadlock-victim-selection"
+# TODO before release: add the Zenodo DOI minted for the v2.1.0 tag, e.g.
+# doi: "10.5281/zenodo.XXXXXXX"

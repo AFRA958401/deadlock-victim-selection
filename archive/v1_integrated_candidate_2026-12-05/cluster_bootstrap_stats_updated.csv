@@ -1,0 +1,13 @@
+policy,comparator,metric,n_clusters,mean_cluster_paired_difference,cluster_bootstrap_ci95_low,cluster_bootstrap_ci95_high,bootstrap_sign_p_unadjusted,interpretation
+path-a,minimum-cost,wasted_work,72,-0.7731481481481494,-2.462962962962964,0.898148148148147,0.367,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,lowest-priority,wasted_work,72,-6.745370370370371,-8.189814814814817,-5.328703703703706,0.0,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,minimum-history,wasted_work,72,-19.375,-22.48148148148148,-16.157407407407405,0.0,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,fixed-weight,wasted_work,72,-0.12037037037037034,-0.8009259259259258,0.45370370370370394,0.741,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,adaptive-runtime,wasted_work,72,0.03703703703703701,-0.16666666666666638,0.2361111111111115,0.726,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,path-a-strict,wasted_work,72,1.0509259259259254,0.4351851851851849,1.7314814814814805,0.0,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,random,wasted_work,72,-14.412037037037035,-16.745370370370367,-12.236111111111109,0.0,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,sqlserver-inspired,wasted_work,72,-1.8611111111111123,-3.2129629629629637,-0.5694444444444454,0.002,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,innodb-inspired,wasted_work,72,-0.7731481481481494,-2.4583333333333353,0.8518518518518511,0.356,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,small-case-oracle,wasted_work,72,-0.7731481481481494,-2.51851851851852,0.8055555555555536,0.343,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,wound-wait-proxy,wasted_work,72,-1.8611111111111123,-3.101851851851853,-0.592592592592593,0.005,"positive means Path A wastes more work; exploratory, synthetic only"
+path-a,wait-die-proxy,wasted_work,72,6.791666666666665,5.35648148148148,8.319444444444443,0.0,"positive means Path A wastes more work; exploratory, synthetic only"

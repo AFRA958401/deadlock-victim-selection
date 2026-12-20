@@ -1,0 +1,20 @@
+# Source and docs: always LF so SHA-256 hashes are identical on every platform.
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+*.cff  text eol=lf
+*.yml  text eol=lf
+*.sql  text eol=lf
+LICENSE text eol=lf
+# Data: never touch line endings. Archived CSVs were written by Python's csv module (CRLF)
+# and their SHA-256 hashes are recorded in the metadata and SHA256SUMS.txt.
+*.csv  -text
+*.png  binary
+*.docx binary
+*.pdf  binary
+archive/** -text
+
+data/legacy/** binary
+extension_path_a/results_v1_precorrection/** binary
+archive/** binary

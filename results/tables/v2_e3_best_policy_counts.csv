@@ -1,0 +1,11 @@
+,best_among_recovery_policies,best_among_all_policies
+Adaptive,70,70
+Fixed Weight,13,13
+Minimum Cost,49,49
+Lowest Priority,17,17
+Minimum History,29,29
+Youngest First,58,58
+Random,13,13
+Tuned Weight,39,39
+Wait-Die,0,0
+Wound-Wait,0,0
